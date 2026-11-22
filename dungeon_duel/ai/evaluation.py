@@ -1,3 +1,7 @@
+"""
+Hero-perspective heuristic evaluation function for Minimax and MCTS.
+"""
+
 from dungeon_duel.core.models import Actor, GameState, OutcomeType, Position, TileType
 from dungeon_duel.core.rules import calculate_damage, get_hero_current_attack
 from dungeon_duel.ai.bfs import get_tactical_distance, bfs_path, hero_objective_path

@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-surface: #111317;
+    --color-surface-dim: #111317;
+    --color-surface-bright: #37393e;
+    --color-surface-lowest: #0c0e12;
+    --color-surface-low: #1a1c20;
+    --color-surface-container: #1e2024;
+    --color-surface-high: #282a2e;
+    --color-surface-highest: #333539;
+    --color-on-surface: #e2e2e8;
+    --color-on-surface-variant: #d4c4b0;
+    --color-outline: #9d8f7c;
+    --color-outline-variant: #504535;
+    --color-primary: #ffc665;
+    --color-primary-container: #e5a93c;
+    --color-on-primary: #432c00;
+    --color-secondary: #ffb3af;
+    --color-secondary-container: #a4001b;
+    --color-tertiary: #10e7d2;
+    --color-tertiary-container: #00c9b6;
+  }
+
+  body {
+    background-color: #111317;
+    color: #e2e2e8;
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-headline {
+    font-family: 'Cinzel', serif;
+  }
+
+  code, pre, .font-mono, .font-telemetry {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111317;
+}
+::-webkit-scrollbar-thumb {
+  background: #282a2e;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffc665;
+}
+
+/* Material symbols outlined font helper */
+@keyframes duel-lunge {
+  0% { transform: translate(0, 0) scale(1); }
+  18% { transform: translate(var(--lx), var(--ly)) scale(1.16); }
+  58% { transform: translate(var(--lx), var(--ly)) scale(1.16); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes duel-hit {
+  0%, 100% { transform: translate(0, 0); filter: none; }
+  12% { transform: translate(var(--hx), var(--hy)); filter: brightness(2.6) saturate(1.5); }
+  28% { transform: translate(calc(var(--hx) * -0.7), calc(var(--hy) * -0.5)); filter: brightness(1.7); }
+  46% { transform: translate(calc(var(--hx) * 0.4), calc(var(--hy) * 0.2)); filter: brightness(1.25); }
+  68% { filter: none; }
+}
+
+@keyframes duel-slash-x {
+  0% { opacity: 0.4; transform: scaleX(0.2); }
+  18% { opacity: 1; transform: scaleX(1); }
+  60% { opacity: 1; transform: scaleX(1); }
+  100% { opacity: 0; transform: scaleX(1.15); }
+}
+
+@keyframes duel-slash {
+  0% { opacity: 0.35; transform: translate(-50%, -50%) rotate(var(--slash-rot)) scaleX(0.35); }
+  16% { opacity: 1; transform: translate(-50%, -50%) rotate(var(--slash-rot)) scaleX(1); }
+  62% { opacity: 1; transform: translate(-50%, -50%) rotate(var(--slash-rot)) scaleX(1.05); }
+  100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--slash-rot)) scaleX(1.25); }
+}
+
+@keyframes duel-impact {
+  0% { opacity: 0.95; transform: translate(-50%, -50%) scale(0.25); }
+  35% { opacity: 0.75; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.6); }
+}
+
+@keyframes duel-damage {
+  0% { opacity: 1; transform: translate(-50%, 2px) scale(0.8); }
+  14% { opacity: 1; transform: translate(-50%, -8px) scale(1.2); }
+  72% { opacity: 1; transform: translate(-50%, -12px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -22px) scale(1); }
+}
+
+@keyframes duel-hp {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.2); filter: brightness(2); }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}

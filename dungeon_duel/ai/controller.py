@@ -1,3 +1,7 @@
+"""
+Shared AI decision controller pipeline.
+"""
+
 from typing import Dict, Any, Optional, Tuple
 from dungeon_duel.core.models import GameState, Action, ActionType, Actor, Difficulty
 from dungeon_duel.core.actions import DIRECTIONS

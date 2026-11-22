@@ -1,3 +1,8 @@
+"""
+Entrypoint for python -m dungeon_duel.
+Supports both graphical launch and headless execution mode.
+"""
+
 import argparse
 import sys
 from dungeon_duel.core.models import Difficulty

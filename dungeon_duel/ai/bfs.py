@@ -1,3 +1,7 @@
+"""
+Breadth-First Search implementation for orthogonal grid navigation.
+"""
+
 from collections import deque
 from typing import List, Optional, Tuple, Set
 from dungeon_duel.core.models import Position, TileType, ActionType, GameState, ItemType
